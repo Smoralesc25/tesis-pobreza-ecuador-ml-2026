@@ -1,0 +1,18 @@
+{
+  "modelo_ingreso_2026": "xgboost",
+  "linea_2025": 91.66666666666671,
+  "linea_2026": 94.08333333333348,
+  "pobreza_2025_con_bonos_pct": 16.85218319893708,
+  "pobreza_2025_sin_bonos_pct": 20.15257862484164,
+  "impacto_bonos_2025_pp": 3.3003954259045614,
+  "pobreza_2026_con_bonos_pct": 18.46194399606103,
+  "pobreza_2026_sin_bonos_pct": 21.690376090209494,
+  "impacto_bonos_2026_pp": 3.228432094148463,
+  "brecha_2025_con_bonos": 5.104883738387958,
+  "brecha_2025_sin_bonos": 7.3496037061606625,
+  "brecha_2026_con_bonos": 5.83865966033091,
+  "brecha_2026_sin_bonos": 8.199830224095733,
+  "pct_hogares_reciben_bono": 13.023869867303967,
+  "bono_pc_mediana_beneficiarios": 18.333333333333332,
+  "fecha": "2026-07-12T17:14:22.743823"
+}

@@ -1,0 +1,5 @@
+Proyeccion M1 (xgboost)
+Pobreza 2025 obs: 16.84%
+Pobreza 2025 pred: 17.49%
+Pobreza 2026 proyectada: 18.46%
+Linea 2026: USD 94.08

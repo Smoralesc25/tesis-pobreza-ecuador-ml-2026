@@ -1,0 +1,19 @@
+{
+  "fecha": "2026-08-08 23:55:10.519997",
+  "modelo": "xgboost",
+  "linea_pobreza_2022_usd": 91.66666666666671,
+  "factor_recalibracion_umbral": 1.1981445983216004,
+  "umbral_recalibrado_2022_usd": 109.82992151281343,
+  "clasificacion_pobreza": "smearing (Duan) con umbral recalibrado",
+  "retransformacion_mapa": "naive",
+  "umbral_hogares_supresion": 50,
+  "n_hogares_cpv": 5188827,
+  "n_personas_cpv": 16884398.0,
+  "pobreza_nacional_personas_naive_pct": 17.104098114721058,
+  "pobreza_nacional_personas_smearing_pct": 12.662009033428376,
+  "pobreza_nacional_personas_recalibrada_pct": 17.141606114710157,
+  "n_sectores": 53466,
+  "n_parroquias": 1042,
+  "n_cantones": 221,
+  "n_provincias": 24
+}

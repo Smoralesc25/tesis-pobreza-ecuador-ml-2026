@@ -1,0 +1,159 @@
+{
+  "fecha": "2026-08-08 23:48:43.355924",
+  "modelo_fijado": "xgboost",
+  "criterio_seleccion": "menor RMSE en test sobre ingreso real (USD/mes pc, retransformación con factor de Duan)",
+  "n_train": 416516,
+  "n_test": 103771,
+  "n_predictors": 58,
+  "predictors": [
+    "hogar_escolaridad_prom",
+    "ipm_priv_count",
+    "interac_educ_formalidad",
+    "jefe_escolaridad",
+    "nbi_total",
+    "indice_hacinamiento",
+    "hogar_tiene_profesional",
+    "piso",
+    "hogar_max_escolaridad",
+    "def_hab",
+    "hogar_num_con_seguridad",
+    "deficit_total",
+    "estado_piso",
+    "hogar_tasa_alfabetismo",
+    "estado_pared",
+    "hogar_priv_educacion",
+    "hogar_escolaridad_prom_ocupados",
+    "estado_techo",
+    "hogar_nivel_predominante",
+    "techo",
+    "total_dependientes",
+    "hogar_ocup_gobierno",
+    "hogar_num_miembros",
+    "hogar_tasa_desempleo",
+    "total_hijos_hogar",
+    "tipo_via",
+    "hogar_priv_trabajo",
+    "hogar_num_estudiantes",
+    "hogar_num_adolescentes",
+    "n_servicios",
+    "area_urbano",
+    "hogar_no_asiste_escuela",
+    "nbi_priv_servicios",
+    "prop_miembros_ocupados",
+    "hogar_num_ninos",
+    "prop_formalidad_hogar",
+    "deficit_cuantitativo",
+    "deficit_cualitativo",
+    "pared",
+    "num_cuartos",
+    "num_dormitorios",
+    "servicio_higienico",
+    "hacinamiento_critico",
+    "ipm_basura_inadecuada",
+    "jefe_etnia",
+    "jefe_edad",
+    "jefe_condact",
+    "jefe_categoria_ocup",
+    "hogar_analfabeto",
+    "madre_soltera",
+    "madre_soltera_hijos",
+    "tipo_vivienda",
+    "tenencia_vivienda",
+    "elec",
+    "agua_adecuada",
+    "saneamiento",
+    "basura",
+    "cocina_exclusiva"
+  ],
+  "smearing_factors": {
+    "random_forest": 1.2112252108634254,
+    "xgboost": 1.1966562586741571
+  },
+  "xgb_n_estimators_refit": 1736,
+  "metricas_test": {
+    "random_forest": {
+      "log": {
+        "rmse": 0.5138420123551709,
+        "mae": 0.37270087555763115,
+        "r2": 0.6527225726245132,
+        "n": 103771
+      },
+      "usd": {
+        "rmse": 259.24746873297244,
+        "mae": 102.91797433812276,
+        "r2": 0.4579821121736881,
+        "n": 103771
+      },
+      "usd_smearing": {
+        "rmse": 248.03016576877073,
+        "mae": 103.88006211417273,
+        "r2": 0.5038721837302362,
+        "n": 103771
+      }
+    },
+    "xgboost": {
+      "log": {
+        "rmse": 0.4907503526541228,
+        "mae": 0.35598508888386465,
+        "r2": 0.6832339882450288,
+        "n": 103771
+      },
+      "usd": {
+        "rmse": 243.05166821600847,
+        "mae": 98.0502844735292,
+        "r2": 0.5235889976254284,
+        "n": 103771
+      },
+      "usd_smearing": {
+        "rmse": 235.3922698339485,
+        "mae": 102.62457979955747,
+        "r2": 0.5531425904305527,
+        "n": 103771
+      }
+    }
+  },
+  "nota_escalas": "El target de entrenamiento siempre es ln(ingpc). Las métricas 'log' son sobre esa escala; 'usd' evalúa exp(pred) contra el ingreso real; 'usd_smearing' aplica además el factor de Duan estimado en validación 2024 para corregir el sesgo de retransformación.",
+  "linea_pobreza_test_usd": 91.66666666666671,
+  "pobreza_test_obs": 0.16852183198937082,
+  "pobreza_test_pred": {
+    "naive": 0.1888181051482458,
+    "smearing": 0.11960328240547104
+  },
+  "nota_pobreza": "'naive' clasifica con exp(pred); 'smearing' con exp(pred) x factor de Duan. Duan corrige la media del ingreso pero, como la predicción comprime la distribución, tiende a subestimar la tasa de pobreza.",
+  "clasificacion_pobreza_test": {
+    "naive": {
+      "accuracy": 0.8732279772256153,
+      "precision": 0.6102279721433188,
+      "recall": 0.6842244172717499,
+      "f1": 0.6451112177734969,
+      "tasa_obs": 0.16839809644325487,
+      "tasa_pred": 0.18881810514824582,
+      "n": 103771
+    },
+    "smearing": {
+      "accuracy": 0.8786019277297584,
+      "precision": 0.6964830029232676,
+      "recall": 0.49467099123244707,
+      "f1": 0.5784809338221724,
+      "tasa_obs": 0.16839809644325485,
+      "tasa_pred": 0.11960328240547105,
+      "n": 103771
+    },
+    "smearing_recalibrado": {
+      "accuracy": 0.8732105891120601,
+      "precision": 0.6097106104656164,
+      "recall": 0.6865812578973189,
+      "f1": 0.6458667034847452,
+      "tasa_obs": 0.16839809644325485,
+      "tasa_pred": 0.1896292682117332,
+      "n": 103771
+    }
+  },
+  "recalibracion_umbral": {
+    "factor": 1.1981445983216004,
+    "linea_validacion_2024_usd": 91.0,
+    "umbral_recalibrado_test_usd": 109.82992151281343,
+    "pobreza_test_pred_recalibrada": 0.18962926821173318,
+    "nota": "Factor τ/línea aprendido con el ingreso predicho (Duan) en la validación 2024 para reproducir la tasa observada; aplicado a la línea de 2025 (test) y, en el scoring, a la línea del censo 2022. Corrige el sesgo de subestimación y mejora la sensibilidad de la clasificación sin usar el año de prueba (sin fuga)."
+  }
+}

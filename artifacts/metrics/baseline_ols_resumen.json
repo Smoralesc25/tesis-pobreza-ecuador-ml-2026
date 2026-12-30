@@ -1,0 +1,288 @@
+{
+  "fecha": "2026-12-29 21:31:46.806339",
+  "descripcion": "Modelo lineal de referencia (MCO ponderado con imputación por mediana en train) evaluado bajo las mismas particiones temporales, pesos, predictores y factor de Duan (validación 2024) que M1 y M2.",
+  "m1_ols": {
+    "modelo": "ols",
+    "granularity": "anual",
+    "n_predictors_base": 40,
+    "n_features_total": 43,
+    "feature_names": [
+      "nbi_total",
+      "ipm_priv_count",
+      "estado_pared",
+      "deficit_total",
+      "estado_techo",
+      "hogar_tiene_profesional",
+      "hogar_escolaridad_prom",
+      "hogar_num_con_seguridad",
+      "nbi_priv_servicios",
+      "deficit_cuantitativo",
+      "deficit_cualitativo",
+      "n_servicios",
+      "tipo_via_3",
+      "tipo_vivienda_2",
+      "hogar_tasa_alfabetismo",
+      "indice_hacinamiento",
+      "prop_formalidad_hogar",
+      "nbi_saneamiento_inadecuado",
+      "hacinamiento_critico",
+      "saneamiento",
+      "jefe_etnia_6",
+      "pared",
+      "agua_adecuada",
+      "hogar_sin_seg_social",
+      "tipo_vivienda_5",
+      "total_dependientes",
+      "hogar_priv_educacion",
+      "hogar_num_ninos",
+      "ipm_basura_inadecuada",
+      "hogar_num_infantes",
+      "total_hijos_hogar",
+      "hogar_tasa_subocupacion",
+      "hogar_ocup_patrono",
+      "hogar_num_adolescentes",
+      "hogar_ocup_privado",
+      "hogar_num_miembros",
+      "hogar_tasa_desempleo",
+      "hogar_no_asiste_escuela",
+      "num_cuartos",
+      "jefe_categoria_ocup_3",
+      "ln_ingpc_lag1",
+      "ln_ingpc_lag2",
+      "cohort_te"
+    ],
+    "smearing_factor": 1.0454413938741773,
+    "intercept": 2.1469355543846707,
+    "metricas": {
+      "train_fit": {
+        "log": {
+          "rmse": 0.0975817671225244,
+          "mae": 0.07023893075045075,
+          "r2": 0.9156386237455413,
+          "n": 1578
+        },
+        "usd": {
+          "rmse": 28.65429591653902,
+          "mae": 18.78219310331975,
+          "r2": 0.9186618394340047,
+          "n": 1578
+        },
+        "usd_smearing": {
+          "rmse": 30.912627739355212,
+          "mae": 22.682355593164786,
+          "r2": 0.9053355945574806,
+          "n": 1578
+        }
+      },
+      "train_val": {
+        "log": {
+          "rmse": 0.1225651512603596,
+          "mae": 0.08582357418112992,
+          "r2": 0.8754122098415172,
+          "n": 801
+        },
+        "usd": {
+          "rmse": 40.13437764530523,
+          "mae": 23.795268301785523,
+          "r2": 0.8579315854298711,
+          "n": 801
+        },
+        "usd_smearing": {
+          "rmse": 39.09951690777696,
+          "mae": 22.745498886535273,
+          "r2": 0.865163568179577,
+          "n": 801
+        }
+      },
+      "train_full": {
+        "log": {
+          "rmse": 0.10656894040556932,
+          "mae": 0.07543777730078392,
+          "r2": 0.9021497329210988,
+          "n": 2379
+        },
+        "usd": {
+          "rmse": 32.93179020860852,
+          "mae": 20.454493712443714,
+          "r2": 0.8973593246828508,
+          "n": 2379
+        },
+        "usd_smearing": {
+          "rmse": 33.86439062144031,
+          "mae": 22.70341942400416,
+          "r2": 0.8914636154623385,
+          "n": 2379
+        }
+      },
+      "test": {
+        "log": {
+          "rmse": 0.1665242906027363,
+          "mae": 0.11997919102554604,
+          "r2": 0.7405035209371646,
+          "n": 798
+        },
+        "usd": {
+          "rmse": 50.24826796829318,
+          "mae": 34.0347215137965,
+          "r2": 0.7692215688698839,
+          "n": 798
+        },
+        "usd_smearing": {
+          "rmse": 49.483655320801226,
+          "mae": 34.06547041178065,
+          "r2": 0.7761915033479885,
+          "n": 798
+        }
+      }
+    },
+    "metricas_test": {
+      "log": {
+        "rmse": 0.1665242906027363,
+        "mae": 0.11997919102554604,
+        "r2": 0.7405035209371646,
+        "n": 798
+      },
+      "usd": {
+        "rmse": 50.24826796829318,
+        "mae": 34.0347215137965,
+        "r2": 0.7692215688698839,
+        "n": 798
+      },
+      "usd_smearing": {
+        "rmse": 49.483655320801226,
+        "mae": 34.06547041178065,
+        "r2": 0.7761915033479885,
+        "n": 798
+      }
+    }
+  },
+  "m2_ols": {
+    "modelo": "ols",
+    "n_train": 416516,
+    "n_test": 103771,
+    "n_predictors": 58,
+    "predictors": [
+      "hogar_escolaridad_prom",
+      "ipm_priv_count",
+      "interac_educ_formalidad",
+      "jefe_escolaridad",
+      "nbi_total",
+      "indice_hacinamiento",
+      "hogar_tiene_profesional",
+      "piso",
+      "hogar_max_escolaridad",
+      "def_hab",
+      "hogar_num_con_seguridad",
+      "deficit_total",
+      "estado_piso",
+      "hogar_tasa_alfabetismo",
+      "estado_pared",
+      "hogar_priv_educacion",
+      "hogar_escolaridad_prom_ocupados",
+      "estado_techo",
+      "hogar_nivel_predominante",
+      "techo",
+      "total_dependientes",
+      "hogar_ocup_gobierno",
+      "hogar_num_miembros",
+      "hogar_tasa_desempleo",
+      "total_hijos_hogar",
+      "tipo_via",
+      "hogar_priv_trabajo",
+      "hogar_num_estudiantes",
+      "hogar_num_adolescentes",
+      "n_servicios",
+      "area_urbano",
+      "hogar_no_asiste_escuela",
+      "nbi_priv_servicios",
+      "prop_miembros_ocupados",
+      "hogar_num_ninos",
+      "prop_formalidad_hogar",
+      "deficit_cuantitativo",
+      "deficit_cualitativo",
+      "pared",
+      "num_cuartos",
+      "num_dormitorios",
+      "servicio_higienico",
+      "hacinamiento_critico",
+      "ipm_basura_inadecuada",
+      "jefe_etnia",
+      "jefe_edad",
+      "jefe_condact",
+      "jefe_categoria_ocup",
+      "hogar_analfabeto",
+      "madre_soltera",
+      "madre_soltera_hijos",
+      "tipo_vivienda",
+      "tenencia_vivienda",
+      "elec",
+      "agua_adecuada",
+      "saneamiento",
+      "basura",
+      "cocina_exclusiva"
+    ],
+    "smearing_factor": 1.2467225369586845,
+    "intercept": 4.414344826834479,
+    "metricas_test": {
+      "log": {
+        "rmse": 0.5760373166264492,
+        "mae": 0.4263363041817621,
+        "r2": 0.5635660033795428,
+        "n": 103771
+      },
+      "usd": {
+        "rmse": 278.72193468551785,
+        "mae": 115.9348819208379,
+        "r2": 0.37349164660370915,
+        "n": 103771
+      },
+      "usd_smearing": {
+        "rmse": 272.24656517026204,
+        "mae": 120.51015892781818,
+        "r2": 0.4022640338248813,
+        "n": 103771
+      }
+    },
+    "linea_pobreza_test_usd": 91.66666666666671,
+    "pobreza_test_obs": 0.1685218319893708,
+    "pobreza_test_pred": {
+      "naive": 0.16012421729406034,
+      "smearing": 0.08325026085826001
+    },
+    "clasificacion_pobreza_test": {
+      "naive": {
+        "accuracy": 0.8473177876778288,
+        "precision": 0.5490740388514197,
+        "recall": 0.5220964640606761,
+        "f1": 0.5352455345110743,
+        "tasa_obs": 0.16839809644325482,
+        "tasa_pred": 0.16012421729406034,
+        "n": 103771
+      },
+      "smearing": {
+        "accuracy": 0.8533285605986674,
+        "precision": 0.6304900238025288,
+        "recall": 0.31169270947060945,
+        "f1": 0.4171571752976043,
+        "tasa_obs": 0.16839809644325482,
+        "tasa_pred": 0.08325026085826001,
+        "n": 103771
+      },
+      "smearing_recalibrado": {
+        "accuracy": 0.8415535362043461,
+        "precision": 0.5263125589028315,
+        "recall": 0.5910276657284977,
+        "f1": 0.5567959987023114,
+        "tasa_obs": 0.16839809644325482,
+        "tasa_pred": 0.18910423506035756,
+        "n": 103771
+      }
+    },
+    "recalibracion_umbral": {
+      "factor": 1.3268305281890935,
+      "linea_validacion_2024_usd": 91.0,
+      "umbral_recalibrado_test_usd": 121.62613175066697,
+      "pobreza_test_pred_recalibrada": 0.18910423506035756
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "fecha": "2026-07-12 15:46:30.481761",
+  "mejor_modelo": "xgboost",
+  "criterio_seleccion": "menor RMSE en test sobre ingreso real (USD/mes pc, retransformación con factor de Duan)",
+  "granularity": "anual",
+  "n_predictors": 40,
+  "smearing_factors": {
+    "xgboost": 1.0421007243713847,
+    "random_forest": 1.0485553601082462
+  },
+  "metricas_test": {
+    "xgboost": {
+      "log": {
+        "rmse": 0.16682397008953334,
+        "mae": 0.12118386256375484,
+        "r2": 0.7395686934043765,
+        "n": 798
+      },
+      "usd": {
+        "rmse": 53.051261255701476,
+        "mae": 35.00095175984455,
+        "r2": 0.7427564759153957,
+        "n": 798
+      },
+      "usd_smearing": {
+        "rmse": 50.37498155215595,
+        "mae": 32.64433351253315,
+        "r2": 0.7680561701509886,
+        "n": 798
+      }
+    },
+    "random_forest": {
+      "log": {
+        "rmse": 0.16516410202984425,
+        "mae": 0.11893456499691912,
+        "r2": 0.744725398951846,
+        "n": 798
+      },
+      "usd": {
+        "rmse": 58.13746936636577,
+        "mae": 35.585054361162854,
+        "r2": 0.6910663104985489,
+        "n": 798
+      },
+      "usd_smearing": {
+        "rmse": 53.769038265546065,
+        "mae": 32.71387195528376,
+        "r2": 0.7357484393520703,
+        "n": 798
+      }
+    }
+  },
+  "nota_escalas": "El target de entrenamiento siempre es ln(ingpc). Las métricas 'log' son sobre esa escala; 'usd' evalúa exp(pred) contra el ingreso real; 'usd_smearing' aplica además el factor de Duan estimado en validación 2024 para corregir el sesgo de retransformación."
+}
