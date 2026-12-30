@@ -3,7 +3,7 @@
 Repositorio oficial de replicación del Proyecto de Titulación previo a la obtención del título de **Magíster en Economía con mención en Inteligencia Artificial Aplicada** — **Universidad Estatal de Milagro (UNEMI)**, Facultad de Posgrados.
 
 - **Autora:** Sandra Carolina Morales Cazar
-- **Tutor:** MSc. Carlos Mario Lazo Vento, Ph.D.
+- **Tutor:** MSc. Carlos Maria Lazo Vento, Ph.D.
 - **Año:** 2026
 
 ---
