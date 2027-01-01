@@ -1,6 +1,6 @@
 # Predicción de la pobreza y evaluación de la incidencia de las transferencias no contributivas en Ecuador para 2026, mediante técnicas de aprendizaje automático
 
-Repositorio oficial de replicación del Proyecto de Titulación previo a la obtención del título de **Magíster en Economía con mención en Inteligencia Artificial Aplicada** — **Universidad Estatal de Milagro (UNEMI)**, Facultad de Posgrados.
+Repositorio oficial de réplica del Proyecto de Titulación previo a la obtención del título de **Magíster en Economía con mención en Inteligencia Artificial Aplicada** — **Universidad Estatal de Milagro (UNEMI)**, Facultad de Posgrados.
 
 - **Autora:** Sandra Carolina Morales Cazar
 - **Tutor:** MSc. Carlos Maria Lazo Vento, Ph.D.
